@@ -324,6 +324,14 @@ a {
   border-color: var(--roxo);
 }
 
+.projeto .status {
+  flex: 0;
+  margin-top: 12px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--verde);
+}
+
 .privado {
   flex: 1;
   text-align: center;

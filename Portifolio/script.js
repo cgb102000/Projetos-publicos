@@ -90,6 +90,52 @@ const projetos = [
   },
 ];
 
+const PRS = 'https://github.com/pulls?q=';
+
+// Contribuições em projetos open source de outras pessoas
+const contribuicoes = [
+  {
+    nome: 'AncientBeast',
+    descricao: 'Jogo de estratégia por turnos open source. Efeitos visuais, melhorias de interface, sons, controles por mouse e toque, e rótulos automáticos de PR no CI.',
+    tags: ['TypeScript', 'Phaser', 'GitHub Actions'],
+    busca: 'repo:FreezingMoon/AncientBeast author:cgb102000 is:pr',
+    status: 'PRs integrados e em análise',
+    repo: 'https://github.com/FreezingMoon/AncientBeast',
+  },
+  {
+    nome: 'Ant Design',
+    descricao: 'Biblioteca de componentes React. Tradução pt-BR (textos de acessibilidade que faltavam e correções) e QA de PRs e bugs na versão 6, com medições publicadas nas issues.',
+    tags: ['React', 'i18n', 'QA'],
+    pr: 'https://github.com/ant-design/ant-design/pull/60002',
+    status: 'PR em análise',
+    repo: 'https://github.com/ant-design/ant-design',
+  },
+  {
+    nome: 'Bruno',
+    descricao: 'Cliente de API open source. Botão de copiar do "Generate Code" aparecendo só ao passar o mouse.',
+    tags: ['React', 'Testes de API'],
+    pr: 'https://github.com/usebruno/bruno/pull/9959',
+    status: 'PR em análise',
+    repo: 'https://github.com/usebruno/bruno',
+  },
+  {
+    nome: 'Flowise',
+    descricao: 'Construtor visual de agentes de IA. Menu lateral sincronizado com a rota ao clicar no logo.',
+    tags: ['React', 'IA'],
+    pr: 'https://github.com/FlowiseAI/Flowise/pull/6580',
+    status: 'PR em análise',
+    repo: 'https://github.com/FlowiseAI/Flowise',
+  },
+  {
+    nome: 'task_manager',
+    descricao: 'API de gerenciamento de tarefas. Paginação nos endpoints de tarefas e usuários.',
+    tags: ['API', 'Back-end'],
+    pr: 'https://github.com/Navashub/task_manager/pull/18',
+    status: 'PR integrado',
+    repo: 'https://github.com/Navashub/task_manager',
+  },
+];
+
 function escapar(texto) {
   const div = document.createElement('div');
   div.textContent = texto;
@@ -112,6 +158,38 @@ function renderizarProjetos() {
         <div class="acoes">${acoes.length ? acoes.join('') : '<span class="privado">Repositório privado</span>'}</div>
       </article>`;
   }).join('');
+}
+
+function renderizarContribuicoes() {
+  const grade = document.getElementById('grade-contribuicoes');
+  grade.innerHTML = contribuicoes.map((c, i) => {
+    const linkPr = c.pr || PRS + encodeURIComponent(c.busca);
+    return `
+      <article class="projeto">
+        <h3>${escapar(c.nome)}</h3>
+        <p>${escapar(c.descricao)}</p>
+        <p class="status" id="status-${i}">${escapar(c.status)}</p>
+        <ul class="tags">${c.tags.map((t) => `<li>${escapar(t)}</li>`).join('')}</ul>
+        <div class="acoes">
+          <a class="principal" href="${linkPr}" target="_blank" rel="noopener">${c.pr ? 'Ver PR' : 'Ver PRs'}</a>
+          <a href="${c.repo}" target="_blank" rel="noopener">Repositório</a>
+        </div>
+      </article>`;
+  }).join('');
+
+  // Contagem ao vivo pela API do GitHub; se falhar, fica o texto fixo
+  contribuicoes.forEach((c, i) => {
+    if (!c.busca) return;
+    const contar = (filtro) => fetch('https://api.github.com/search/issues?per_page=1&q=' + encodeURIComponent(c.busca + ' ' + filtro))
+      .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
+      .then((d) => d.total_count);
+    Promise.all([contar('is:merged'), contar('is:open')])
+      .then(([integrados, abertos]) => {
+        document.getElementById('status-' + i).textContent =
+          `${integrados} PRs integrados · ${abertos} em análise`;
+      })
+      .catch(() => {});
+  });
 }
 
 // Menu para celular
@@ -201,5 +279,6 @@ function iniciarParticulas() {
 
 document.getElementById('ano').textContent = new Date().getFullYear();
 renderizarProjetos();
+renderizarContribuicoes();
 configurarMenu();
 iniciarParticulas();
