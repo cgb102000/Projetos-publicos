@@ -11,10 +11,23 @@ const projetos = [
     codigo: 'https://github.com/cgb102000/teste-automatizado-menudino',
   },
   {
+    nome: 'Triagem de Issues',
+    descricao: 'GitHub Action que faz o primeiro filtro de QA nas issues: pede passos para reproduzir, versão e esperado x obtido quando faltam, e marca com um rótulo que sai sozinho.',
+    tags: ['QA', 'GitHub Actions', 'GitHub API', 'Node.js', 'Testes'],
+    codigo: 'https://github.com/cgb102000/triagem-issues',
+  },
+  {
     nome: 'Vigia de PRs',
     descricao: 'Avisa no Telegram quando alguém comenta, revisa, aprova, integra ou fecha os meus PRs em projetos open source. Roda sozinho no GitHub Actions a cada 15 minutos.',
     tags: ['Node.js', 'GitHub API', 'GitHub Actions', 'Telegram', 'Testes'],
     codigo: 'https://github.com/cgb102000/vigia-prs',
+  },
+  {
+    nome: 'Radar de Issues',
+    descricao: 'Encontra issues livres para contribuir em open source: sem dono, sem PR vinculado, com good first issue ou help wanted, filtrando por linguagem e repositório.',
+    tags: ['JavaScript', 'GitHub API', 'GitHub Pages', 'Testes'],
+    demo: 'https://cgb102000.github.io/radar-issues/',
+    codigo: 'https://github.com/cgb102000/radar-issues',
   },
   {
     nome: 'Faturô',
