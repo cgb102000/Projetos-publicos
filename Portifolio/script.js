@@ -12,8 +12,9 @@ const projetos = [
   },
   {
     nome: 'Triagem de Issues',
-    descricao: 'GitHub Action que faz o primeiro filtro de QA nas issues: pede passos para reproduzir, versão e esperado x obtido quando faltam, e marca com um rótulo que sai sozinho.',
+    descricao: 'GitHub Action publicada no Marketplace que faz o primeiro filtro de QA nas issues: pede passos para reproduzir, versão e esperado x obtido quando faltam, e marca com um rótulo que sai sozinho.',
     tags: ['QA', 'GitHub Actions', 'GitHub API', 'Node.js', 'Testes'],
+    demo: 'https://github.com/marketplace/actions/triagem-de-issues',
     codigo: 'https://github.com/cgb102000/triagem-issues',
   },
   {
