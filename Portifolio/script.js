@@ -11,6 +11,12 @@ const projetos = [
     codigo: 'https://github.com/cgb102000/teste-automatizado-menudino',
   },
   {
+    nome: 'Vigia de PRs',
+    descricao: 'Avisa no Telegram quando alguém comenta, revisa, aprova, integra ou fecha os meus PRs em projetos open source. Roda sozinho no GitHub Actions a cada 15 minutos.',
+    tags: ['Node.js', 'GitHub API', 'GitHub Actions', 'Telegram', 'Testes'],
+    codigo: 'https://github.com/cgb102000/vigia-prs',
+  },
+  {
     nome: 'Faturô',
     descricao: 'Sistema de gestão para pequenos negócios: caixa, mesas com QR Code, estoque, clientes, equipe com permissões, dashboard com DRE e dicas geradas por IA.',
     tags: ['React', 'Node.js', 'MongoDB', 'IA'],
