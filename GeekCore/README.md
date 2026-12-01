@@ -208,3 +208,11 @@ pm2 start server.js
 ## Licença
 
 MIT License - veja LICENSE.md para mais detalhes.
+
+## Deploy da API na Vercel
+
+O backend (Express) é publicado no projeto **geekcore** da Vercel (`https://geekcore.vercel.app`), a partir deste repositório:
+
+- **Root Directory:** `GeekCore`, para a Vercel ler o `vercel.json` desta pasta (sem build de React: todas as rotas vão para `api/index.js`)
+- **Skip deployments** ligado: commits que não mexem em `GeekCore/` não disparam deploy
+- Variáveis de ambiente (`MONGO_URI`, `JWT_SECRET`, `SESSION_SECRET`, `CORS_ORIGINS`) ficam nas configurações do projeto na Vercel
