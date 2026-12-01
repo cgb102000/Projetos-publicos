@@ -5,11 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Caio Gabriel | Portfólio</title>
   <meta name="description" content="Portfólio de Caio Gabriel, QA e desenvolvedor em São José do Rio Preto - SP.">
-  <link rel="icon" href="imagens/giphy.gif">
+  <meta name="theme-color" content="#09090b">
+  <link rel="icon" type="image/svg+xml" href="imagens/logo-cg.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=20261127">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=20261201d">
 </head>
 <body>
   <canvas id="particulas" aria-hidden="true"></canvas>
@@ -17,7 +18,8 @@
   <header class="cabecalho">
     <nav class="nav">
       <a href="#inicio" class="logo" aria-label="Início">
-        <img src="imagens/giphy.gif" alt="">
+        <img src="imagens/logo-cg.svg" alt="" width="36" height="36">
+        <span>Caio Gabriel</span>
       </a>
       <button class="menu-botao" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
         <span></span><span></span><span></span>
@@ -34,22 +36,33 @@
 
   <main>
     <section id="inicio" class="inicio">
-      <div class="cartao-perfil">
-        <img class="foto" src="imagens/eu.jpg" alt="Foto de Caio Gabriel" width="120" height="120">
-        <h1>Caio Gabriel</h1>
-        <p class="local">São José do Rio Preto - SP</p>
+      <div class="apresentacao">
+        <span class="selo">QA · Automação de testes · Open source</span>
+        <h1>Olá, eu sou<br><span class="texto-gradiente">Caio Gabriel</span></h1>
         <p class="cargo">QA / Desenvolvedor</p>
+        <p class="local">São José do Rio Preto - SP</p>
         <p class="resumo">Garanto a qualidade de aplicações web com testes manuais e automatizados, e desenvolvo do front-end ao back-end.</p>
-        <ul class="links">
-          <li><a href="https://github.com/cgb102000" target="_blank" rel="noopener">GitHub</a></li>
-          <li><a href="https://www.linkedin.com/in/caio-g-42626a134/" target="_blank" rel="noopener">LinkedIn</a></li>
-          <li><a href="#projetos">Ver projetos</a></li>
+        <ul class="destaques">
+          <li><strong>GitHub Action</strong> publicada no Marketplace</li>
+          <li>Contribuidor do <strong>Ant Design</strong></li>
+          <li>PRs integrados no <strong>AncientBeast</strong></li>
         </ul>
+        <div class="botoes">
+          <a class="botao principal" href="#projetos">Ver projetos</a>
+          <a class="botao" href="https://github.com/cgb102000" target="_blank" rel="noopener">GitHub</a>
+          <a class="botao" href="https://www.linkedin.com/in/caio-g-42626a134/" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+      <div class="foto-moldura">
+        <img class="foto" src="imagens/eu.jpg" alt="Foto de Caio Gabriel" width="320" height="320">
       </div>
     </section>
 
     <section id="habilidades" class="secao">
-      <h2 class="titulo-secao">Habilidades</h2>
+      <div class="cabeca-secao">
+        <p class="rotulo-secao">01 · Habilidades</p>
+        <h2 class="titulo-secao">O que eu faço</h2>
+      </div>
       <div class="grade-habilidades">
         <div class="habilidade">
           <h3>Qualidade de software (QA)</h3>
@@ -89,31 +102,41 @@
     </section>
 
     <section id="projetos" class="secao">
-      <h2 class="titulo-secao">Projetos</h2>
+      <div class="cabeca-secao">
+        <p class="rotulo-secao">02 · Projetos</p>
+        <h2 class="titulo-secao">Projetos</h2>
+        <p class="subtitulo-secao">Ferramentas de QA, automações com a API do GitHub e aplicações web.</p>
+      </div>
       <div class="grade-projetos" id="grade-projetos"></div>
     </section>
 
     <section id="open-source" class="secao">
-      <h2 class="titulo-secao">Contribuições open source</h2>
+      <div class="cabeca-secao">
+        <p class="rotulo-secao">03 · Open source</p>
+        <h2 class="titulo-secao">Contribuições open source</h2>
+        <p class="subtitulo-secao">Status atualizado ao vivo pela API do GitHub.</p>
+      </div>
       <div class="grade-projetos" id="grade-contribuicoes"></div>
     </section>
 
     <section id="contato" class="secao">
-      <h2 class="titulo-secao">Contato</h2>
       <div class="cartao-contato">
-        <p>Quer conversar sobre um projeto ou oportunidade? Me chame por aqui:</p>
-        <ul class="links links-linha">
-          <li><a href="https://www.linkedin.com/in/caio-g-42626a134/" target="_blank" rel="noopener">LinkedIn</a></li>
-          <li><a href="https://github.com/cgb102000" target="_blank" rel="noopener">GitHub</a></li>
-        </ul>
+        <p class="rotulo-secao">04 · Contato</p>
+        <h3>Vamos conversar?</h3>
+        <p>Quer falar sobre um projeto ou uma oportunidade? Me chame por aqui:</p>
+        <div class="botoes">
+          <a class="botao principal" href="https://www.linkedin.com/in/caio-g-42626a134/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="botao" href="https://github.com/cgb102000" target="_blank" rel="noopener">GitHub</a>
+        </div>
       </div>
     </section>
   </main>
 
   <footer class="rodape">
     <p>© <span id="ano"></span> Caio Gabriel</p>
+    <p><a href="https://github.com/cgb102000/Projetos-publicos/tree/main/Portifolio" target="_blank" rel="noopener">Código deste site</a></p>
   </footer>
 
-  <script src="script.js?v=20261201b"></script>
+  <script src="script.js?v=20261201c"></script>
 </body>
 </html>

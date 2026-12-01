@@ -283,14 +283,14 @@ function iniciarParticulas() {
 
       ctx.beginPath();
       ctx.arc(a.x, a.y, a.r, 0, Math.PI * 2);
-      ctx.fillStyle = 'rgba(86, 243, 81, 0.7)';
+      ctx.fillStyle = 'rgba(249, 115, 22, 0.55)';
       ctx.fill();
 
       for (let j = i + 1; j < particulas.length; j++) {
         const b = particulas[j];
         const dist = Math.hypot(a.x - b.x, a.y - b.y);
         if (dist < 120) {
-          ctx.strokeStyle = `rgba(163, 91, 208, ${0.35 * (1 - dist / 120)})`;
+          ctx.strokeStyle = `rgba(239, 68, 68, ${0.22 * (1 - dist / 120)})`;
           ctx.lineWidth = 1;
           ctx.beginPath();
           ctx.moveTo(a.x, a.y);
