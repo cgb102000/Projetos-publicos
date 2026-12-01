@@ -66,8 +66,8 @@ const projetos = [
   },
   {
     nome: 'Redimensionar Imagem',
-    descricao: 'Redimensiona imagens direto no navegador, de forma rápida e prática.',
-    tags: ['HTML', 'CSS', 'JavaScript'],
+    descricao: 'Redimensiona e converte várias imagens no navegador (JPEG, PNG ou WebP), com tamanhos prontos, porcentagem e download em .zip.',
+    tags: ['React', 'Ant Design', 'Canvas', 'JSZip'],
     demo: BASE + 'Redimensionar%20Imagem/',
     codigo: REPO + 'Redimensionar%20Imagem',
   },

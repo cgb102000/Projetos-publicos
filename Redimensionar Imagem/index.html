@@ -1,69 +1,30 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Redimensionador de Imagem</title>
-    <meta name="description" content="Redimensione imagens direto no navegador, sem enviar nada para servidores.">
-    <link rel="stylesheet" href="source/styles/style.css">
-    <link rel="icon" href="source/images/icon.png" type="image/png">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Redimensionar Imagens</title>
+  <meta name="description" content="Redimensione e converta várias imagens de uma vez, direto no navegador, sem enviar nada para servidores.">
+  <meta name="theme-color" content="#09090b">
+  <link rel="icon" href="source/images/icon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="source/styles/style.css?v=2">
 </head>
 <body>
-    <main class="container">
-        <h1>Redimensionador de Imagem</h1>
-        <p class="subtitulo">As imagens são processadas no seu navegador e não são enviadas para nenhum servidor.</p>
+  <div id="app">
+    <noscript>Este app precisa de JavaScript ativado.</noscript>
+  </div>
 
-        <form id="form">
-            <label for="file-input">Selecione as imagens</label>
-            <input type="file" id="file-input" multiple accept="image/*">
-
-            <fieldset class="tamanho">
-                <legend>Novo tamanho (px)</legend>
-                <div class="campos-tamanho">
-                    <input type="number" id="width" min="1" max="10000" placeholder="Largura" aria-label="Largura em pixels">
-                    <span aria-hidden="true">×</span>
-                    <input type="number" id="height" min="1" max="10000" placeholder="Altura" aria-label="Altura em pixels">
-                </div>
-                <label class="checkbox">
-                    <input type="checkbox" id="keep-ratio" checked>
-                    Manter proporção (preencha só a largura ou só a altura)
-                </label>
-            </fieldset>
-
-            <div class="opcoes">
-                <div>
-                    <label for="format">Formato</label>
-                    <select id="format">
-                        <option value="original">Mesmo da original</option>
-                        <option value="image/jpeg">JPEG</option>
-                        <option value="image/png">PNG</option>
-                        <option value="image/webp">WebP</option>
-                    </select>
-                </div>
-                <div>
-                    <label for="quality">Qualidade: <output id="quality-value">90%</output></label>
-                    <input type="range" id="quality" min="10" max="100" value="90">
-                </div>
-            </div>
-
-            <button type="submit" id="resize-button">Redimensionar imagens</button>
-        </form>
-
-        <p id="status" role="status" aria-live="polite"></p>
-
-        <section id="results" class="resultados" hidden>
-            <div class="resultados-topo">
-                <h2>Resultado</h2>
-                <button type="button" id="download-all" class="secundario">Baixar todas</button>
-            </div>
-            <ul id="results-list"></ul>
-        </section>
-
-        <footer>
-            <p>Desenvolvido por Caio Gabriel</p>
-        </footer>
-    </main>
-
-    <script src="source/scripts/script.js"></script>
+  <!-- React 18 + Ant Design 6 (build UMD, sem etapa de build) -->
+  <script src="https://cdn.jsdelivr.net/npm/react@18.3.1/umd/react.production.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/react-dom@18.3.1/umd/react-dom.production.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/dayjs@1.11.13/dayjs.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/antd@6.7.2/dist/antd-with-locales.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@ant-design/icons@6.3.4/dist/index.umd.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/htm@3.1.1/dist/htm.umd.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js"></script>
+  <script type="module" src="source/scripts/app.js?v=4"></script>
 </body>
 </html>
