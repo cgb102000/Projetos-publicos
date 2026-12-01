@@ -127,7 +127,7 @@ const contribuicoes = [
     descricao: 'Biblioteca de componentes React. Tradução pt-BR (textos de acessibilidade que faltavam e correções) e QA de PRs e bugs na versão 6, com medições publicadas nas issues.',
     tags: ['React', 'i18n', 'QA'],
     pr: 'https://github.com/ant-design/ant-design/pull/60002',
-    status: 'PR em análise',
+    status: 'PR integrado ✅',
     repo: 'https://github.com/ant-design/ant-design',
   },
   {
