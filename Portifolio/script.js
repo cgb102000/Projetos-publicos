@@ -5,32 +5,6 @@ const REPO = 'https://github.com/cgb102000/Projetos-publicos/tree/main/';
 
 const projetos = [
   {
-    nome: 'Teste automatizado MenuDino',
-    descricao: 'Teste exploratório automatizado que valida o fluxo de preenchimento de endereço no site MenuDino.',
-    tags: ['QA', 'Robot Framework', 'Playwright'],
-    codigo: 'https://github.com/cgb102000/teste-automatizado-menudino',
-  },
-  {
-    nome: 'Triagem de Issues',
-    descricao: 'GitHub Action publicada no Marketplace que faz o primeiro filtro de QA nas issues: pede passos para reproduzir, versão e esperado x obtido quando faltam, e marca com um rótulo que sai sozinho.',
-    tags: ['QA', 'GitHub Actions', 'GitHub API', 'Node.js', 'Testes'],
-    demo: 'https://github.com/marketplace/actions/triagem-de-issues',
-    codigo: 'https://github.com/cgb102000/triagem-issues',
-  },
-  {
-    nome: 'Vigia de PRs',
-    descricao: 'Avisa no Telegram quando alguém comenta, revisa, aprova, integra ou fecha os meus PRs em projetos open source. Roda sozinho no GitHub Actions a cada 15 minutos.',
-    tags: ['Node.js', 'GitHub API', 'GitHub Actions', 'Telegram', 'Testes'],
-    codigo: 'https://github.com/cgb102000/vigia-prs',
-  },
-  {
-    nome: 'Radar de Issues',
-    descricao: 'Encontra issues livres para contribuir em open source: sem dono, sem PR vinculado, com good first issue ou help wanted, filtrando por linguagem e repositório.',
-    tags: ['JavaScript', 'GitHub API', 'GitHub Pages', 'Testes'],
-    demo: 'https://cgb102000.github.io/radar-issues/',
-    codigo: 'https://github.com/cgb102000/radar-issues',
-  },
-  {
     nome: 'Faturô',
     descricao: 'Sistema de gestão para pequenos negócios: caixa, mesas com QR Code, estoque, clientes, equipe com permissões, dashboard com DRE e dicas geradas por IA.',
     tags: ['React', 'Node.js', 'MongoDB', 'IA'],
@@ -63,11 +37,11 @@ const projetos = [
     codigo: REPO + 'GeekHub',
   },
   {
-    nome: 'Música para Todos',
-    descricao: 'Busca de músicas, artistas e álbuns em tempo real usando a Web API do Spotify.',
-    tags: ['JavaScript', 'Spotify API'],
-    demo: BASE + 'Spotify/',
-    codigo: REPO + 'Spotify',
+    nome: 'FarmaUnix',
+    descricao: 'Farmácia online com carrinho, taxa de entrega calculada pela distância, mapa da rota e pedido pelo WhatsApp.',
+    tags: ['JavaScript', 'Leaflet', 'OpenStreetMap'],
+    demo: BASE + 'FarmaUnix/src/',
+    codigo: REPO + 'FarmaUnix',
   },
   {
     nome: 'Pokédex',
@@ -77,22 +51,18 @@ const projetos = [
     codigo: REPO + 'Pokedex',
   },
   {
-    nome: 'FarmaUnix',
-    descricao: 'Farmácia online com carrinho, taxa de entrega calculada pela distância, mapa da rota e pedido pelo WhatsApp.',
-    tags: ['JavaScript', 'Leaflet', 'OpenStreetMap'],
-    demo: BASE + 'FarmaUnix/src/',
-    codigo: REPO + 'FarmaUnix',
+    nome: 'Música para Todos',
+    descricao: 'Busca de músicas, artistas e álbuns em tempo real usando a Web API do Spotify.',
+    tags: ['JavaScript', 'Spotify API'],
+    demo: BASE + 'Spotify/',
+    codigo: REPO + 'Spotify',
   },
   {
-    nome: 'Ciclos',
-    descricao: 'App para acompanhar ciclos de medicamentos, com calendário, lembretes no Telegram, controle de estoque, histórico e smoke test automatizado da API.',
-    tags: ['Node.js', 'PostgreSQL', 'Prisma', 'PWA', 'Testes de API'],
-  },
-  {
-    nome: 'Audio to Text',
-    descricao: 'Transcreve arquivos de áudio para texto usando o modelo Whisper.',
-    tags: ['Python', 'Flask', 'Whisper'],
-    codigo: REPO + 'Audio%20to%20Text',
+    nome: 'Radar de Issues',
+    descricao: 'Encontra issues livres para contribuir em open source: sem dono, sem PR vinculado, com good first issue ou help wanted, filtrando por linguagem e repositório.',
+    tags: ['JavaScript', 'GitHub API', 'GitHub Pages', 'Testes'],
+    demo: 'https://cgb102000.github.io/radar-issues/',
+    codigo: 'https://github.com/cgb102000/radar-issues',
   },
   {
     nome: 'Redimensionar Imagem',
@@ -107,6 +77,36 @@ const projetos = [
     tags: ['HTML', 'CSS', 'JavaScript'],
     demo: BASE + 'Contador%20de%20caracteres%20e%20palavras/',
     codigo: REPO + 'Contador%20de%20caracteres%20e%20palavras',
+  },
+  {
+    nome: 'Triagem de Issues',
+    descricao: 'GitHub Action publicada no Marketplace que faz o primeiro filtro de QA nas issues: pede passos para reproduzir, versão e esperado x obtido quando faltam, e marca com um rótulo que sai sozinho.',
+    tags: ['QA', 'GitHub Actions', 'GitHub API', 'Node.js', 'Testes'],
+    demo: 'https://github.com/marketplace/actions/triagem-de-issues',
+    codigo: 'https://github.com/cgb102000/triagem-issues',
+  },
+  {
+    nome: 'Vigia de PRs',
+    descricao: 'Avisa no Telegram quando alguém comenta, revisa, aprova, integra ou fecha os meus PRs em projetos open source. Roda sozinho no GitHub Actions a cada 15 minutos.',
+    tags: ['Node.js', 'GitHub API', 'GitHub Actions', 'Telegram', 'Testes'],
+    codigo: 'https://github.com/cgb102000/vigia-prs',
+  },
+  {
+    nome: 'Teste automatizado MenuDino',
+    descricao: 'Teste exploratório automatizado que valida o fluxo de preenchimento de endereço no site MenuDino.',
+    tags: ['QA', 'Robot Framework', 'Playwright'],
+    codigo: 'https://github.com/cgb102000/teste-automatizado-menudino',
+  },
+  {
+    nome: 'Audio to Text',
+    descricao: 'Transcreve arquivos de áudio para texto usando o modelo Whisper.',
+    tags: ['Python', 'Flask', 'Whisper'],
+    codigo: REPO + 'Audio%20to%20Text',
+  },
+  {
+    nome: 'Ciclos',
+    descricao: 'App para acompanhar ciclos de medicamentos, com calendário, lembretes no Telegram, controle de estoque, histórico e smoke test automatizado da API.',
+    tags: ['Node.js', 'PostgreSQL', 'Prisma', 'PWA', 'Testes de API'],
   },
 ];
 
