@@ -197,16 +197,30 @@ function renderizarContribuicoes() {
       </article>`;
   }).join('');
 
-  // Contagem ao vivo pela API do GitHub; se falhar, fica o texto fixo
+  // Status ao vivo pela API do GitHub; se falhar (ex.: limite de 60 consultas/hora), fica o texto fixo
   contribuicoes.forEach((c, i) => {
+    const alvo = document.getElementById('status-' + i);
+
+    // PR único: integrado, em análise ou fechado
+    const pr = c.pr?.match(/github\.com\/([^/]+\/[^/]+)\/pull\/(\d+)/);
+    if (pr) {
+      fetch(`https://api.github.com/repos/${pr[1]}/pulls/${pr[2]}`)
+        .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
+        .then((d) => {
+          alvo.textContent = d.merged ? 'PR integrado ✅' : d.state === 'open' ? 'PR em análise' : 'PR fechado';
+        })
+        .catch(() => {});
+      return;
+    }
+
+    // Vários PRs no mesmo projeto: contagem de integrados e em análise
     if (!c.busca) return;
     const contar = (filtro) => fetch('https://api.github.com/search/issues?per_page=1&q=' + encodeURIComponent(c.busca + ' ' + filtro))
       .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
       .then((d) => d.total_count);
     Promise.all([contar('is:merged'), contar('is:open')])
       .then(([integrados, abertos]) => {
-        document.getElementById('status-' + i).textContent =
-          `${integrados} PRs integrados · ${abertos} em análise`;
+        alvo.textContent = `${integrados} PRs integrados · ${abertos} em análise`;
       })
       .catch(() => {});
   });
