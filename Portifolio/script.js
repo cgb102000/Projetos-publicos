@@ -11,6 +11,13 @@ const projetos = [
     demo: 'https://faturo-frontend.vercel.app/home',
   },
   {
+    nome: 'Gerador de Imagens',
+    descricao: 'Gera imagens com IA a partir de uma descrição, grátis e sem cadastro. Estilos, formatos, galeria pública, filtro de conteúdo, denúncias e página de moderação.',
+    tags: ['React', 'Ant Design', 'Cloudflare Workers', 'IA', 'Testes'],
+    demo: 'https://cgb102000.github.io/gerador-imagens/',
+    codigo: 'https://github.com/cgb102000/gerador-imagens',
+  },
+  {
     nome: 'NutriVision AI',
     descricao: 'Tire uma foto da refeição e a IA estima calorias e macronutrientes. Diário nutricional, metas diárias, sequência de dias e pontos. Login com Google.',
     tags: ['React', 'Supabase', 'IA', 'Vercel'],
