@@ -11,11 +11,30 @@ const projetos = [
     demo: 'https://faturo-frontend.vercel.app/home',
   },
   {
+    nome: 'Bíblia Águas Tranquilas',
+    descricao: 'App Android com a Bíblia inteira em português, sem internet e sem cadastro. Versículo do dia com lembrete, letra ajustável, modo escuro, leitura em voz alta, busca e versículos salvos. Em preparação para a Google Play.',
+    tags: ['Android', 'Kotlin', 'Jetpack Compose', 'Testes'],
+    demo: 'https://cgb102000.github.io/',
+  },
+  {
+    nome: 'Jabuti Apps',
+    descricao: 'Minha marca de aplicativos para Android em português: apps simples, com letra que dá para ler e poucos botões.',
+    tags: ['Android', 'HTML', 'CSS', 'GitHub Pages'],
+    demo: 'https://cgb102000.github.io/',
+    codigo: 'https://github.com/cgb102000/cgb102000.github.io',
+  },
+  {
     nome: 'Gerador de Imagens',
     descricao: 'Gera imagens com IA a partir de uma descrição, grátis e sem cadastro. Estilos, formatos, galeria pública, filtro de conteúdo, denúncias e página de moderação.',
     tags: ['React', 'Ant Design', 'Cloudflare Workers', 'IA', 'Testes'],
     demo: 'https://cgb102000.github.io/gerador-imagens/',
     codigo: 'https://github.com/cgb102000/gerador-imagens',
+  },
+  {
+    nome: 'Risquito',
+    descricao: 'Livro de colorir personalizado: você escolhe o tema, a IA desenha e uma pessoa revisa cada página. O site tem um livro de exemplo para pintar na tela e 3 folhas grátis; a venda ainda não abriu.',
+    tags: ['JavaScript', 'Cloudflare Workers', 'D1', 'IA', 'Testes'],
+    demo: 'https://risquito.caiogabriel10.workers.dev',
   },
   {
     nome: 'NutriVision AI',
